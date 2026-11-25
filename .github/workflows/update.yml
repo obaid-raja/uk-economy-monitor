@@ -1,0 +1,39 @@
+name: Update data
+
+# ONS publishes most monthly releases at 07:00 UK time in the middle of the month
+# (labour market, CPI, retail sales, GDP). Check every weekday morning from the
+# 10th to the 25th; commit only when something has actually changed.
+on:
+  schedule:
+    - cron: "30 8 10-25 * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt pytest
+      - name: Download, validate, forecast, score
+        run: python run_update.py --message-file commit_message.txt
+      - name: Tests
+        run: pytest -q
+      - name: Commit if the data changed
+        run: |
+          if [ -n "$(git status --porcelain data forecasts)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data forecasts outputs
+            git commit -F commit_message.txt
+            git push
+          else
+            echo "No new data today."
+          fi
