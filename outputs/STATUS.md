@@ -1,6 +1,6 @@
 # UK economy: latest figures
 
-Updated automatically on 2026-11-25 from ONS and Bank of England data.
+Updated automatically on 2026-11-30 from ONS and Bank of England data.
 
 Bank Rate is **4.00%** (changed on 05 November 2026).
 
