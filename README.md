@@ -1,10 +1,10 @@
-﻿# UK Economy Monitor
+# UK Economy Monitor
 
 **Where is UK inflation heading, and how much should you trust the forecast?**
 
 A live monitor of the UK economy built on official data from the **Office for National Statistics (ONS)** and the **Bank of England**. It downloads 17 series on release days, checks them, forecasts CPI inflation six months ahead and **saves every forecast before the outcome is known**, so its accuracy can be judged in public, month after month. I add a short written note each month.
 
-**▶ Interactive app:** *link added after deployment* · **Latest figures:** [outputs/STATUS.md](outputs/STATUS.md) (regenerated on every update) · **Monthly notes:** [commentary/](commentary/)
+**▶ Interactive app: [uk-economy-monitor.streamlit.app](https://uk-economy-monitor.streamlit.app/)** · **Latest figures:** [outputs/STATUS.md](outputs/STATUS.md) (regenerated on every update) · **Monthly notes:** [commentary/](commentary/)
 
 <!-- latest-note:start -->
 *My note for November 2026. Earlier notes are in [commentary/](commentary/).*
