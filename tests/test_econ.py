@@ -73,6 +73,20 @@ def test_ledger_records_once_per_data_month(tmp_path, monkeypatch):
     assert len(ledger) == 6 and (ledger.forecast == 3.9).all()
 
 
+def test_readme_shows_the_newest_note(tmp_path, monkeypatch):
+    from econ import readme
+    (tmp_path / "commentary").mkdir()
+    (tmp_path / "commentary" / "2026-11.md").write_text("old note", encoding="utf-8")
+    (tmp_path / "commentary" / "2026-12.md").write_text("new note", encoding="utf-8")
+    (tmp_path / "README.md").write_text(f"top\n{readme.START}\nstale\n{readme.END}\nbottom", encoding="utf-8")
+    monkeypatch.setattr(readme, "COMMENTARY", tmp_path / "commentary")
+    monkeypatch.setattr(readme, "README", tmp_path / "README.md")
+    assert readme.update() is True
+    text = (tmp_path / "README.md").read_text(encoding="utf-8")
+    assert "new note" in text and "old note" not in text and "stale" not in text
+    assert text.startswith("top") and text.endswith("bottom") and "December 2026" in text
+
+
 def test_stored_data_passes_validation():
     from run_update import validate
     checks = validate(fetch.load_all(), fetch.load_decisions())

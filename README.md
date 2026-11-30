@@ -1,4 +1,4 @@
-# UK Economy Monitor
+﻿# UK Economy Monitor
 
 **Where is UK inflation heading, and how much should you trust the forecast?**
 
@@ -6,20 +6,40 @@ A live monitor of the UK economy built on official data from the **Office for Na
 
 **▶ Interactive app:** *link added after deployment* · **Latest figures:** [outputs/STATUS.md](outputs/STATUS.md) (regenerated on every update) · **Monthly notes:** [commentary/](commentary/)
 
-## November 2026 at a glance
+<!-- latest-note:start -->
+*My note for November 2026. Earlier notes are in [commentary/](commentary/).*
 
-Data to October 2026 for prices and interest rates, September for pay and GDP, and August for jobs.
+## November 2026: inflation is rising again, and so is Bank Rate
 
-- **Inflation is rising again.** CPI was **3.6%** in October, up from 2.6% in June, and has been above the 2% target for 25 months. The rise is in **goods** (2.2% in July to 3.5% in October). Services inflation (3.7%) and core inflation (2.8%) are lower than a year ago.
-- **The Bank of England raised Bank Rate to 4.00% on 5 November 2026**, its first increase since August 2023. Mortgage markets moved first: the average 2-year fixed rate rose from 3.93% in January to **5.39% in October**, while Bank Rate did not change.
-- **Real pay growth is close to zero.** Regular pay is growing 3.5% a year, about the same as prices (+0.3 points).
-- **Forecast: CPI rises to about 3.9% in November 2026**, mostly because of a base effect (prices fell 0.2% in November 2025), and stays around 3.9% to 4.0% over the winter.
+**Data to October 2026 (CPI), September 2026 (pay), August 2026 (jobs).**
+
+**What happened**
+
+- CPI inflation rose to **3.6%** in October, up from a low of 2.6% in June. It has now been above the 2% target for 25 months in a row.
+- The rise is coming from **goods**: goods inflation went from 2.2% in July to 3.5% in October. Services (3.7%) and core inflation (2.8%) were flat on the month and are lower than a year ago (4.5% and 3.4%). Food inflation is low at 0.9%.
+- The Bank of England **raised Bank Rate from 3.75% to 4.00% on 5 November**, its first increase since August 2023.
+- Mortgage rates moved first. The average quoted 2-year fixed rate (75% LTV) rose from 3.93% in January to **5.39% in October**, while Bank Rate did not change in that period. Lenders price fixed deals off market expectations, not today's Bank Rate.
+- Regular pay growth slowed to 3.5%, from 4.7% a year earlier. With prices rising about as fast, **real pay growth is close to zero (+0.3 points)**.
+- The labour market itself looks steady: unemployment is 4.6%, down from 5.0% a year ago, and GDP grew 0.75% in the three months to September.
+
+**My forecast**
+
+My model expects CPI to rise again to about **3.9% in November**. Most of that is a base effect: prices fell 0.2% between October and November 2025, while November is normally flat to slightly up. When that fall drops out of the annual comparison, the annual rate goes up even if prices behave normally this month. The model then has inflation around 3.9% to 4.0% through the winter and higher in April, when energy, water and other regulated bills usually change. The April number is the least reliable part: it depends on Ofgem's price cap announcement in February, which a statistical model cannot know.
+
+**What I'll check next month**
+
+- Whether November CPI (published 16 December) comes in close to 3.9%. This is the first forecast in the live record, so it is the first real test.
+- Whether services inflation keeps falling. If it does, the rise in headline inflation is mostly about goods and base effects, not wages.
+- Pay and unemployment for September and October (published 15 December).
+<!-- latest-note:end -->
+
+*The charts below are redrawn automatically on every data update.*
 
 ![Inflation](outputs/figures/1_inflation.png)
 
 ![Forecast](outputs/figures/2_forecast.png)
 
-## The forecast, and how it was tested
+## The forecast, and how it was tested (figures as of November 2026)
 
 Each model forecasts the **month-by-month change in the CPI price index**, then turns it into an annual rate. That is how base effects are handled: next month's annual rate depends on this month's price change *compared with the same month last year*, which is already known.
 
@@ -83,7 +103,7 @@ pip install -r requirements.txt
 streamlit run app.py              # the app, from the stored data
 python run_update.py              # download the latest data, validate, forecast, rebuild
 python run_update.py --offline    # rebuild from stored data
-pip install pytest && pytest      # 11 tests: parsing, base effects, anchoring, ledger never overwritten, app runs
+pip install pytest && pytest      # 12 tests: parsing, base effects, anchoring, ledger never overwritten, README note, app runs
 ```
 
 ```

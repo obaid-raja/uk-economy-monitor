@@ -12,7 +12,7 @@ from datetime import date
 
 import pandas as pd
 
-from econ import fetch, figures, forecast as F, indicators as I
+from econ import fetch, figures, forecast as F, indicators as I, readme
 from econ.series import FORECAST_DIR, OUTPUTS, ROOT
 
 TABLES, FIGS = OUTPUTS / "tables", OUTPUTS / "figures"
@@ -84,6 +84,7 @@ def main(offline: bool = False, message_file: str | None = None) -> None:
     figures.pay_and_prices(df, FIGS / "4_pay_and_prices.png")
     figures.rates(df, decisions, FIGS / "5_rates.png")
     write_status(summ, fc, model, scored, facts)
+    readme.update()
 
     msg = (f"Data update {date.today():%d %b %Y}: CPI to {data_to:%b %Y} ({pub.dropna().iloc[-1]:.1f}%)"
            + (f", new forecast recorded" if added else "") + (f"; changed: {', '.join(changed)}" if changed else ""))

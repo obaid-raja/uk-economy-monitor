@@ -1,0 +1,31 @@
+name: Show latest note in README
+
+# When a monthly note is added or edited in commentary/, copy it into the README.
+on:
+  push:
+    branches: [main]
+    paths: ["commentary/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas==3.1.1
+      - run: python -m econ.readme
+      - name: Commit if the README changed
+        run: |
+          if [ -n "$(git status --porcelain README.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "Show latest monthly note in README"
+            git push
+          fi
