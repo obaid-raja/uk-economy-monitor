@@ -9,8 +9,6 @@ import re
 import time
 import urllib.error
 import urllib.request
-from datetime import date
-
 import pandas as pd
 
 from econ.series import RELEASES, SERIES, SERIES_DIR
@@ -128,7 +126,8 @@ def update_all(pause: float = 3.0, log=print) -> list[str]:
         log(f"  {spec['code']:8} {spec['key']:14} to {releases[-1]['latest']}")
     daily = fetch_bank_rate_daily()
     daily.assign(date=daily["date"].dt.strftime("%Y-%m-%d")).to_csv(SERIES_DIR / "bank_rate_decisions.csv", index=False)
-    pd.DataFrame(releases).assign(checked=date.today().isoformat()).to_csv(RELEASES, index=False)
+    # No "checked on" date here: the file should only change when ONS or the BoE publish something.
+    pd.DataFrame(releases).to_csv(RELEASES, index=False)
     return changed
 
 
