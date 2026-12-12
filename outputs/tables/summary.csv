@@ -6,7 +6,7 @@ regular_pay,"Regular pay growth, whole economy (3-month average, year on year)",
 real_pay,Real regular pay growth (pay growth minus CPI),Sep 2026,0.33,0.83,0.9,-0.57
 unemployment,Unemployment rate (16+),Aug 2026,4.6,4.7,5.0,-0.4
 employment,Employment rate (16-64),Aug 2026,75.4,75.3,75.1,0.3
-gdp_3m,"GDP growth, 3 months on previous 3 months",Sep 2026,0.75,0.62,0.17,0.58
+gdp_3m,"GDP growth, 3 months on previous 3 months",Oct 2026,0.58,0.75,0.03,0.55
 retail_yoy,"Retail sales volume, year on year",Oct 2026,2.27,0.39,1.5,0.77
 bank_rate,Bank Rate (end of month),Nov 2026,4.0,3.75,4.0,0.0
 mortgage_2y,2-year fixed mortgage rate (75% LTV),Nov 2026,5.3,5.39,4.06,1.24

@@ -1,6 +1,6 @@
 # UK economy: latest figures
 
-Updated automatically on 2026-12-07 from ONS and Bank of England data.
+Updated automatically on 2026-12-12 from ONS and Bank of England data.
 
 Bank Rate is **4.00%** (changed on 05 November 2026).
 
@@ -13,7 +13,7 @@ Bank Rate is **4.00%** (changed on 05 November 2026).
 | Real regular pay growth (pay growth minus CPI) | Sep 2026 | 0.3 | 0.9 |
 | Unemployment rate (16+) | Aug 2026 | 4.6 | 5.0 |
 | Employment rate (16-64) | Aug 2026 | 75.4 | 75.1 |
-| GDP growth, 3 months on previous 3 months | Sep 2026 | 0.8 | 0.2 |
+| GDP growth, 3 months on previous 3 months | Oct 2026 | 0.6 | 0.0 |
 | Retail sales volume, year on year | Oct 2026 | 2.3 | 1.5 |
 | Bank Rate (end of month) | Nov 2026 | 4.00 | 4.00 |
 | 2-year fixed mortgage rate (75% LTV) | Nov 2026 | 5.30 | 4.06 |

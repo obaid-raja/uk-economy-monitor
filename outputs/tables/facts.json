@@ -19,8 +19,8 @@
   "unemployment": 4.6,
   "unemployment_year_ago": 5.0,
   "unemployment_month": "August 2026",
-  "gdp_3m": 0.7491856677524389,
-  "gdp_month": "September 2026",
+  "gdp_3m": 0.5847953216373991,
+  "gdp_month": "October 2026",
   "mortgage_2y": 5.3,
   "mortgage_2y_low": 3.93,
   "mortgage_2y_low_month": "January 2026",
@@ -36,6 +36,6 @@
     "CPI annual rate rebuilt from the index: within 0.2 points of the published rate in all 454 months (the index is published rounded).",
     "Bank Rate: month-end series matches the daily decisions in all 143 months since 2015."
   ],
-  "updated": "2026-12-07",
+  "updated": "2026-12-12",
   "scored_forecasts": 0
 }
