@@ -13,12 +13,12 @@
   "bank_rate_now": 4.0,
   "bank_rate_change_date": "05 November 2026",
   "bank_rate_before": 3.75,
-  "pay": 3.5,
-  "pay_month": "September 2026",
-  "real_pay": 0.3333333333333335,
-  "unemployment": 4.6,
-  "unemployment_year_ago": 5.0,
-  "unemployment_month": "August 2026",
+  "pay": 3.4,
+  "pay_month": "October 2026",
+  "real_pay": 0.0,
+  "unemployment": 4.7,
+  "unemployment_year_ago": 5.1,
+  "unemployment_month": "September 2026",
   "gdp_3m": 0.5847953216373991,
   "gdp_month": "October 2026",
   "mortgage_2y": 5.3,
@@ -36,6 +36,6 @@
     "CPI annual rate rebuilt from the index: within 0.2 points of the published rate in all 454 months (the index is published rounded).",
     "Bank Rate: month-end series matches the daily decisions in all 143 months since 2015."
   ],
-  "updated": "2026-12-12",
+  "updated": "2026-12-16",
   "scored_forecasts": 0
 }
