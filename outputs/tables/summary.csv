@@ -1,7 +1,7 @@
 key,measure,period,latest,previous,year_ago,change_on_year
-cpi,CPI inflation,Oct 2026,3.6,3.5,3.6,0.0
-core,"Core CPI (excl. energy, food, alcohol, tobacco)",Oct 2026,2.8,2.8,3.4,-0.6
-services,Services CPI,Oct 2026,3.7,3.7,4.5,-0.8
+cpi,CPI inflation,Nov 2026,3.6,3.6,3.2,0.4
+core,"Core CPI (excl. energy, food, alcohol, tobacco)",Nov 2026,2.8,2.8,3.2,-0.4
+services,Services CPI,Nov 2026,3.7,3.7,4.4,-0.7
 regular_pay,"Regular pay growth, whole economy (3-month average, year on year)",Oct 2026,3.4,3.6,4.6,-1.2
 real_pay,Real regular pay growth (pay growth minus CPI),Oct 2026,0.0,0.43,0.87,-0.87
 unemployment,Unemployment rate (16+),Sep 2026,4.7,4.6,5.1,-0.4

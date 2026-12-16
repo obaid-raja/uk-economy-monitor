@@ -6,9 +6,9 @@ Bank Rate is **4.00%** (changed on 05 November 2026).
 
 | Measure | Period | Latest | A year ago |
 |---|---|---:|---:|
-| CPI inflation | Oct 2026 | 3.6 | 3.6 |
-| Core CPI (excl. energy, food, alcohol, tobacco) | Oct 2026 | 2.8 | 3.4 |
-| Services CPI | Oct 2026 | 3.7 | 4.5 |
+| CPI inflation | Nov 2026 | 3.6 | 3.2 |
+| Core CPI (excl. energy, food, alcohol, tobacco) | Nov 2026 | 2.8 | 3.2 |
+| Services CPI | Nov 2026 | 3.7 | 4.4 |
 | Regular pay growth, whole economy (3-month average, year on year) | Oct 2026 | 3.4 | 4.6 |
 | Real regular pay growth (pay growth minus CPI) | Oct 2026 | 0.0 | 0.9 |
 | Unemployment rate (16+) | Sep 2026 | 4.7 | 5.1 |
@@ -23,13 +23,13 @@ Bank Rate is **4.00%** (changed on 05 November 2026).
 
 | Month | Forecast | 80% range |
 |---|---:|---|
-| Nov 2026 | 3.9% | 3.5% to 4.2% |
-| Dec 2026 | 3.9% | 3.3% to 4.3% |
-| Jan 2027 | 3.9% | 3.2% to 4.3% |
-| Feb 2027 | 4.0% | 3.2% to 4.5% |
-| Mar 2027 | 4.0% | 3.0% to 4.6% |
-| Apr 2027 | 4.4% | 3.4% to 5.0% |
+| Dec 2026 | 3.6% | 3.2% to 3.9% |
+| Jan 2027 | 3.6% | 3.0% to 4.0% |
+| Feb 2027 | 3.7% | 3.0% to 4.1% |
+| Mar 2027 | 3.7% | 2.9% to 4.2% |
+| Apr 2027 | 4.1% | 3.1% to 4.7% |
+| May 2027 | 4.2% | 3.2% to 4.7% |
 
 ## Live forecast record
 
-No recorded forecast has reached its target month yet. The first is scored when ONS publishes the next CPI figures.
+1 forecasts scored so far. Mean absolute error 0.30 points (naive: 0.00); 100% landed inside the 80% range.

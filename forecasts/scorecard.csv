@@ -1,1 +1,2 @@
 made_on,data_to,model,target,horizon,forecast,lo80,hi80,naive,actual,error,naive_error,inside_80
+2026-11-25,2026-10,Seasonal + momentum,2026-11,1,3.9,3.53,4.22,3.6,3.6,0.3,0.0,True
