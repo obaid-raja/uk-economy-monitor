@@ -7,7 +7,7 @@ real_pay,Real regular pay growth (pay growth minus CPI),Oct 2026,0.0,0.43,0.87,-
 unemployment,Unemployment rate (16+),Sep 2026,4.7,4.6,5.1,-0.4
 employment,Employment rate (16-64),Sep 2026,75.3,75.4,74.9,0.4
 gdp_3m,"GDP growth, 3 months on previous 3 months",Oct 2026,0.58,0.75,0.03,0.55
-retail_yoy,"Retail sales volume, year on year",Oct 2026,2.27,0.39,1.5,0.77
+retail_yoy,"Retail sales volume, year on year",Nov 2026,2.68,1.87,1.2,1.47
 bank_rate,Bank Rate (end of month),Nov 2026,4.0,3.75,4.0,0.0
 mortgage_2y,2-year fixed mortgage rate (75% LTV),Nov 2026,5.3,5.39,4.06,1.24
 mortgage_5y,5-year fixed mortgage rate (75% LTV),Nov 2026,5.17,5.2,4.06,1.11

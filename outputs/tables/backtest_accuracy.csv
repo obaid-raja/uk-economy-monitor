@@ -2,7 +2,7 @@ period,model,1,2,3,4,5,6,mean_1_to_6
 2015 onwards,Naive,0.301,0.484,0.646,0.827,1.009,1.171,0.74
 2015 onwards,Seasonal pattern,0.279,0.433,0.552,0.705,0.845,0.98,0.632
 2015 onwards,Seasonal + momentum,0.284,0.425,0.538,0.673,0.798,0.918,0.606
-2015 onwards,SARIMA,0.274,0.427,0.555,0.736,0.9,1.066,0.66
+2015 onwards,SARIMA,0.274,0.427,0.554,0.736,0.9,1.066,0.66
 excluding 2021-23 surge,Naive,0.22,0.333,0.404,0.516,0.618,0.703,0.465
 excluding 2021-23 surge,Seasonal pattern,0.22,0.295,0.337,0.414,0.469,0.518,0.376
 excluding 2021-23 surge,Seasonal + momentum,0.225,0.296,0.337,0.404,0.457,0.493,0.369
